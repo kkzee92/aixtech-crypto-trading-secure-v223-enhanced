@@ -1,0 +1,30 @@
+# Example configuration - copy to settings.yaml (gitignored) and customize
+# Never commit real API keys or secrets
+
+api:
+  coingecko_base: "https://api.coingecko.com/api/v3"
+  timeout: 10
+  max_retries: 3
+  backoff_factor: 1.5
+
+security:
+  enable_anomaly_detection: true
+  extreme_change_threshold: 40.0  # percent
+  log_level: INFO
+  rate_limit_awareness: true
+  zero_trust_mode: true
+
+strategies:
+  btc:
+    momentum_threshold: 2.5
+    strong_momentum: 5.0
+    volume_confirmation: true
+  eth:
+    relative_strength_threshold: 1.5
+  alt:
+    volatility_regime: 8.0
+    mean_reversion_band: 12.0
+  stable:
+    depeg_threshold: 0.02  # 2%
+  defi:
+    volume_momentum_threshold: 10.0

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+*.yaml
+!config/settings.example.yaml
+.venv/
+venv/
+.idea/
+.vscode/
